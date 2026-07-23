@@ -13,7 +13,7 @@ echo "=> [2/5] Generating optimized Containerfile..."
 cat << 'EOF' > acreetionos_workspace/Containerfile
 FROM quay.io/archlinux/archlinux:latest
 
-ADD https://raw.githubusercontent.com/AcreetionOS-Code/acreetionos/main/pacman.conf /etc/pacman.conf
+ADD https://gitlab.acreetionos.org/natalie/acreetionos-hyprbola/-/raw/main/pacman.conf /etc/pacman.conf
 
 RUN pacman -Syyu --noconfirm archiso git grub && \
     pacman -Scc --noconfirm
@@ -32,7 +32,7 @@ sudo podman run --rm -it --privileged \
   -v "$OUTPUT_DIR:/host_output" \
   acreetionos-builder /bin/bash -c "
     echo '=> Cloning AcreetionOS release-1 branch...' &&
-    git clone --branch release-1 https://gitlab.acreetionos.org/cobra3282000/acreetionos.git &&
+    git clone --branch release-1 https://gitlab.acreetionos.org/natalie/acreetionos-hyprbola.git &&
     cd acreetionos &&
     
     echo '=> Stripping useless sudo commands from build scripts...' &&
