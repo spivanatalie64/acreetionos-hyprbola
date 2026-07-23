@@ -1,2 +1,12 @@
-Server = https://iso.acreetionos.org/repo-main/$arch
-#Server = https://iso.acreetionos.org/repo/$arch
+## Hyperbola GNU/Linux-libre HTTPS Mirrors
+Server = https://hyperbola.info
+Server = https://fsf.org
+Server = https://nluug.nl
+Server = https://cedia.org.ec
+
+# ArchLinux HTTPS Mirrors
+[core]
+Include = /etc/pacman.d/mirrorlist2
+
+[extra]
+Include = /etc/pacman.d/mirrorlist2

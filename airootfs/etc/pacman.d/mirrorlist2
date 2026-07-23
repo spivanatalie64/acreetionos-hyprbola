@@ -1,1 +1,2 @@
-Server = https://iso.acreetionos.org/personal
+Server = https://iso.acreetionos.org/repo-main/$arch
+#Server = https://iso.acreetionos.org/repo/$arch
